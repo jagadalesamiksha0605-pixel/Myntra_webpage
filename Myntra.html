@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      #logo {
+        display: flex;
+        flex-basis: 5%;
+        align-items: center;
+        justify-content: center;
+        margin-left: 70px;
+      }
+      #logo img {
+        height: 60px;
+        width: 60px;
+
+        /* flex-basis: 10%; */
+      }
+      #nav_part1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-basis: 50%;
+
+        /* font-family: "Montserrat", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: <weight>;
+      font-style: normal; */
+      }
+      #nav_part1 a {
+        text-decoration: none;
+        color: black;
+      }
+      nav {
+        height: 85px;
+        width: 100%;
+        border-bottom: 1px solid rgba(19, 16, 16, 0.048);
+        box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.15);
+        background-color: white;
+        margin-top: 20px;
+        display: flex;
+        align-items: center;
+        font-family: "Montserrat", sans-serif;
+        /* font-optical-sizing: auto; */
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      nav #nav_part2 {
+        display: flex;
+        flex-basis: 25%;
+        /* margin-left: 20px; */
+      }
+      nav #nav_part2 input {
+        width: 400px;
+        height: 50px;
+        border-radius: 7px;
+        border-color: rgba(255, 255, 255, 0.336);
+        background-color: rgb(245, 241, 241);
+        font-size: 15px;
+        /* margin-left: 10px; */
+      }
+      nav #nav_part3 {
+        display: flex;
+        flex-basis: 15%;
+        /* margin-left: 30px; */
+        /* background-color: black; */
+        justify-content: space-evenly;
+      }
+
+      nav #nav_part3 a {
+        text-decoration: none;
+        color: black;
+        display: flex;
+      }
+
+      nav #nav_part3 a i {
+        padding-left: 40px;
+      }
+
+      #thumbnail a {
+        height: 500px;
+        width: 90%;
+        margin: 50px auto;
+        display: flex;
+      }
+      #thumbnail > thumbnail1 {
+        height: 100%;
+        width: 50%;
+      }
+      #ad1 {
+        margin-top: -50px;
+      }
+      #ad1 a {
+        display: flex;
+        width: 80%;
+        height: 150px;
+        margin-top: 0px;
+        margin-left: 200px;
+      }
+
+      .ad2 > a img{
+        display: flex;
+        width: 90%;
+        /* margin-left: 520px; */
+        margin-left: 120px;
+        margin-top:-1px;
+      }
+
+      .itemlist{
+        /* width: 100%; */
+        margin: 20px 10px 0px 100px;
+        /* margin-left: 500px; */
+        display: flex;
+      }
+
+      .itemlist > img{
+        /* flex-wrap:0px ; */
+        width: 273px;
+        height: ;
+        /* flex-wrap: 10px; */
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div id="logo">
+        <img src="./Assets\myntra_logo.jpg" alt="" />
+      </div>
+
+      <div id="nav_part1">
+        <a href="#">MEN</a>
+        <a href="#">WOMEN</a>
+        <a href="#">KIDS</a>
+        <a href="#">BEAUTY</a>
+        <a href="#">GENZ</a>
+        <a href="#">STUDIO <sup style="color: rgb(247, 47, 114)">NEW</sup></a>
+      </div>
+
+      <div id="nav_part2">
+        <input
+          type="text"
+          placeholder=" &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Search for products, brand and more"
+        />
+      </div>
+
+      <div id="nav_part3">
+        <a href="#"><i class="fa-solid fa-user"></i><br />Profile</a>
+        <a href="#"><i class="fa-solid fa-heart"></i><br />Wishlist</a>
+        <a href="#"><i class="fa-solid fa-bag-shopping"></i><br />Bag</a>
+      </div>
+    </nav>
+
+    <div>
+      <div id="thumbnail">
+        <a href="#">
+          <img src="./Assets\myntra_img.webp" alt="" id="thumbnail2" />
+          <img id="thumbnail1" src="./Assets\myntra.webp" alt="" />
+        </a>
+      </div>
+
+      <div id="ad1">
+        <a href="#">
+          <img src="./Assets\biba.webp" alt="" />
+          <img src="./Assets\realme.webp" alt="" />
+        </a>
+      </div>
+
+      
+    </div>
+    <div id="container">
+      <div class="ad2">
+        <a href="#">
+          <img src="./Assets\ad.webp" alt="" />
+          <img src="./Assets\celebration.webp" alt="">
+          
+          
+        </a>
+      </div>
+
+    </div>
+    <div class="itemlist">
+            <img src="./Assets\item1.webp" alt="" class="items">
+            <img src="./Assets\item2.webp" alt="" class="items">
+            <img src="./Assets\item3.webp" alt="" class="items">
+            <img src="./Assets\item4.webp" alt="" class="items">
+            <img src="./Assets\item54.webp"alt=""class="items">
+            <img src="./Assets\item6.webp" alt="" class="items">
+            
+            
+          </div>
+          <!-- <h1>...</h1> -->
+          <div class="itemlist" style="margin-top: 100px;">
+            <img src="./Assets\item7.webp" alt="">
+            <img src="./As-sets\item11.webp" alt="">
+            <img src="./Assets\item12.webp" alt="">
+            <img src="./Assets\item8.webp" alt="">
+            <img src="./Assets\item9.webp" alt="">
+            <img src="./Assets\item10.webp" alt="">
+
+          </div>
+  </body>
+</html>
